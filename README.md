@@ -13,4 +13,4 @@ The Queue Management template is updated weekly and used to track scheduled acti
 
 |Template | Email Summary | Scheduled Agents |
 | --- | --- | --- |
-|![Queue Management](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Queue%20Management%20Template.jpg) | ![Queue Management](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/QM%20Email%20Report.jpg) | ![Scheduled Agents](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Scheduled%20Agents.png)
+|![Queue Management Template](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Queue%20Management%20Template.jpg) | ![Queue Management Email Summary](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/QM%20Email%20Report.jpg) | ![Queue Management Scheduled Agents](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Scheduled%20Agents.png)
