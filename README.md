@@ -1,6 +1,12 @@
 <h1 align="center">Templates</h1>
 
-### Project Road Map Template
+### Project Road Map
 
 The project road map template features a custom Gnatt chart that graphically displays the project timeline. 
 ![Subscription Management Reportt](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Project%20Road%20Map.jpg)
+
+
+### Queue Management
+
+The Queue Management template is updated weekly and used to track scheduled activities. Each activity type is defined on a hidden sheet and named as a reference, so when the Agent Name is used, only those marked as capable of handling "X" activity appear in the list. This unique template serves many functions beyond showing who and what is scheduled for the following week. It is a protected document, shared with agents via Microsoft Teams for easy access. It also neatly summarizes scheduled hours and special projects, keeping leadership informed.
+![Queue Management]()
