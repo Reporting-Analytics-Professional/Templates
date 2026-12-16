@@ -22,5 +22,5 @@ The Queue Management template is updated weekly and used to track scheduled acti
 <a href="https://github.com/Reporting-Analytics-Professional/Dashboards">Dashboards</a>  
 <a href="https://github.com/Reporting-Analytics-Professional/Reports">Reports</a>  
 <a href="https://github.com/Reporting-Analytics-Professional/Presentations">Presentations</a> 
-<a href="https://github.com/Reporting-Analytics-Professional/Reporting-Analytics-Professional">About Me</a>
+<a href="https://github.com/Reporting-Analytics-Professional">About Me</a>
 </h1>
