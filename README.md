@@ -9,4 +9,5 @@ The project road map template features a custom Gnatt chart that graphically dis
 ### Queue Management
 
 The Queue Management template is updated weekly and used to track scheduled activities. Each activity type is defined on a hidden sheet and named as a reference, so when the Agent Name is used, only those marked as capable of handling "X" activity appear in the list. This unique template serves many functions beyond showing who and what is scheduled for the following week. It is a protected document, shared with agents via Microsoft Teams for easy access. It also neatly summarizes scheduled hours and special projects, keeping leadership informed.
+![Queue Management](https://github.com/Reporting-Analytics-Professional/Screenshots/blob/main/Queue%20Management%20Template.jpg)
 ![Queue Management]()
